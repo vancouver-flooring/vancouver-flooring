@@ -22,8 +22,10 @@ media/                             uploaded photos and videos
    repo's "Add file → Upload files" page, or use GitHub Desktop.
 4. At https://dash.cloudflare.com go to **Workers & Pages → Create →
    Pages → Import an existing Git repository**, connect GitHub and pick the
-   repo. Leave the framework preset as *None* and the build command and
-   output directory empty, then click **Save and Deploy**.
+   repo. Leave the framework preset as *None*, set the build command to
+   `python3 scripts/build_sitemap.py` (it rebuilds `sitemap.xml` from the
+   gallery on every deploy), leave the output directory empty, then click
+   **Save and Deploy**.
 5. About a minute later the site is live at
    `https://<project-name>.pages.dev/`. Every commit to `main`, including
    saves from the admin, redeploys it automatically.
